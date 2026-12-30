@@ -1,0 +1,6 @@
+name = "docker-proxy"
+main = "_worker.js"
+compatibility_date = "2026-12-30"
+workers_dev = true
+
+# 绑定自定义域名或 Routes 请在 Cloudflare 控制台配置。
